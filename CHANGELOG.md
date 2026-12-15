@@ -2,6 +2,19 @@
 
 All notable changes to `rich-editor-fullscreen` will be documented in this file.
 
+## 1.3.4 - 2026-12-15
+
+### Fixed
+
+- Security advisories patched in the dependency tree (cross-spawn 6.0.10, follow-redirects 1.16.3)
+
+### Changed
+
+- Bundled tiptap updated to 3.35.2
+- Dependency updates: tailwindcss 4.3.5, vitest 5.1.2, jsdom 30.1.3, prettier 3.10.3, postcss 8.5.35
+- Replaced abandoned nunomaduro/larastan with larastan/larastan
+- GitHub Actions updates: actions/setup-node 7.2.0, stefanzweifel/changelog-updater-action 1.13.3, stefanzweifel/git-auto-commit-action 7.2.1
+
 ## 1.3.3 - 2026-10-27
 
 ### Changed
